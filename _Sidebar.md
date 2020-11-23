@@ -1,2 +1,2 @@
 - [[Home]]
-- Theriak-Domino
+- [[Theriak-Domino]]
