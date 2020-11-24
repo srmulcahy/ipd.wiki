@@ -9,6 +9,7 @@
 ### Download precompiled programs
 
 * [Doug Tinkham](https://dtinkham.net/peq.html) has precompiled Windows (and Mac) executables updated as of 2018-09-13
+* [Pierre Lanari shared some precompiled Windows executables](https://www.dropbox.com/s/b3t4rjop106akt5/Cygwindll4Theriak.zip?dl=0) in the Theriak Domino Forum
 
 ### Compile with MinGW
 
