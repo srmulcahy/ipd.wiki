@@ -23,7 +23,7 @@ Below are instructions for compiling Theriak Domino on Windows 10, modified from
 
 ### Compile with Cygwin
 
-[Some advice on the Theriak-Domino Forum)](https://research-talk.org/viewtopic.php?f=4&t=43 suggested this might help if you experience errors compiling with MingGW
+[Some advice on the Theriak-Domino Forum](https://research-talk.org/viewtopic.php?f=4&t=43 suggested this might help if you experience errors compiling with MingGW
 
 1. [Follow the instructions on here](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Cygwin_HowTo.html) to install [Cygwin](https://cygwin.com/)
 2. After the install open cygwin.bat in C:\cygwin64\cygwin.bat
