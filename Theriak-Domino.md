@@ -31,4 +31,5 @@ Below are instructions for compiling Theriak Domino on Windows 10, modified from
 3. To compile the TD programs with MinG64, `cd` into the extracted folder of TD files
 4. Run `make all` to compile the executables
 
+![Figure 7 of White et al, 2002 calculated with Theriak-Domino](https://github.com/srmulcahy/ipd/blob/main/benchmarks/2007-white-pelite-theriakdomino/fig-07/plot.svg)
 
