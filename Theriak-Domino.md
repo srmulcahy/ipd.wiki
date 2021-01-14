@@ -2,7 +2,8 @@
 
 * [Theriak-Domino website](https://titan.minpet.unibas.ch/minpet/theriak/theruser.html) software homepage
 * [Doug Tinkham website](http://dtinkham.net/peq.html) for Theriak Domino database files
-* [Theriak-Domino Discussion Forum](http://research-talk.org/index.php?sid=fcd67d009184152cd47b2a7bb0425e63) Community-based discussion and support for Theriak-Domino software
+* [Theriak-Domino Discussion Forum](http://research-talk.org/index.php?sid=fcd67d009184152cd47b2a7bb0425e63) Community-based discussion and supportfor Theriak-Domino software
+* [Jay Ague Matlab software for TD](https://people.earth.yale.edu/software-and-pseudosections/jay-ague) 
 
 ## Installation on Windows 10
 
